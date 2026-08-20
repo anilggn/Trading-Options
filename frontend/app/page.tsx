@@ -1,0 +1,5 @@
+const nav = ["Dashboard","Trades","Journal","Strategies","Risk","Analytics","Investments","Tax","Reports","Import","Help","Settings"];
+const kpis = ["Financial Year","Total Turnover","Gross Profit","Gross Loss","Net Realised P&L","Unrealised P&L","Total Charges","Net P&L","Winning Trades","Losing Trades","Win Rate","Profit Factor"];
+export default function Home() {
+  return <main className="shell"><aside className="sidebar"><h1>Trading Intelligence Journal</h1>{nav.map(item => <a key={item}>{item}</a>)}</aside><section className="content"><div className="hero"><p>Phase 1 Foundation</p><h2>Decision-quality analytics for Indian traders</h2><span>RAW DATA → CALCULATION → ANALYSIS → INSIGHT → SUGGESTED ACTION</span></div><div className="grid">{kpis.map(kpi => <article className="card" key={kpi}><small>{kpi}</small><strong>Ready</strong><p>Connect imports in Phase 2 to calculate this metric with explainable formulas.</p></article>)}</div><section className="panel"><h3>Authentication foundation</h3><p>Backend registration, login, JWT authorization, profile and user settings are available through the FastAPI API.</p></section></section></main>;
+}
