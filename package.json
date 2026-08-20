@@ -1,0 +1,1 @@
+{"scripts":{"test":"pytest backend/tests","dev:backend":"cd backend && uvicorn app.main:app --reload","dev:frontend":"cd frontend && npm run dev","build":"cd frontend && npm run build"}}
